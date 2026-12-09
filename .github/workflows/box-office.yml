@@ -1,0 +1,31 @@
+name: Box office stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/scripts/box-office.mjs", ".github/workflows/box-office.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node .github/scripts/box-office.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+      - name: Commit if changed
+        run: |
+          git config user.name "ikramarshad"
+          git config user.email "45259810+ikramarshad@users.noreply.github.com"
+          git add assets/box-office.svg
+          git diff --cached --quiet || (git commit -m "Update box office stats" && git push)

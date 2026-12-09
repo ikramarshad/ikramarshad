@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Ikram's Studio: a stick figure walks in and says Hi, I'm Ikram. I code and I animate.">
+<style>
+  .holes{animation:roll 3s linear infinite}
+  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+  .flicker{animation:flick 4s steps(1) infinite}
+  @keyframes flick{0%{opacity:.0}12%{opacity:.06}14%{opacity:0}47%{opacity:.04}49%{opacity:0}80%{opacity:.07}82%{opacity:0}}
+  .title{opacity:0;animation:titleIn .9s ease-out .3s forwards}
+  @keyframes titleIn{0%{opacity:0;transform:translateY(12px)}40%{opacity:.6}50%{opacity:.2}100%{opacity:1;transform:none}}
+  .sub{opacity:0;animation:fade .8s ease-out 1s forwards}
+  .clap{opacity:0;animation:fade .6s ease-out 1.5s forwards}
+  @keyframes fade{to{opacity:1}}
+  .clapTop{transform-origin:0 0;transform-box:fill-box;animation:snap 4s ease-in-out 1.8s infinite}
+  @keyframes snap{0%,70%,100%{transform:rotate(-10deg)}78%{transform:rotate(0)}}
+  .walker{transform:translateX(420px);animation:walk 2.2s ease-out .2s forwards}
+  @keyframes walk{to{transform:translateX(0)}}
+  .legL,.legR{transform-box:view-box;transform-origin:0px 70px;animation:step .35s ease-in-out 7 alternate}
+  .legR{animation-direction:alternate-reverse}
+  @keyframes step{from{transform:rotate(-10deg)}to{transform:rotate(22deg)}}
+  .bob{animation:bob .35s ease-in-out 7 alternate .2s}
+  @keyframes bob{to{transform:translateY(-4px)}}
+  .wave{transform-box:view-box;transform-origin:0px 32px;animation:wave 1.2s ease-in-out 2.6s infinite alternate}
+  @keyframes wave{0%{transform:rotate(0)}50%{transform:rotate(-18deg)}100%{transform:rotate(4deg)}}
+  .sign{transform-box:fill-box;transform-origin:10% 100%;transform:scale(0) rotate(-10deg);animation:pop .5s cubic-bezier(.3,1.6,.6,1) 2.4s forwards}
+  @keyframes pop{to{transform:scale(1) rotate(4deg)}}
+  .blink{animation:blink 4s 3s infinite}
+  @keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+  .eye{transform-box:fill-box;transform-origin:center}
+  .dust{opacity:0;animation:dust 2.2s ease-out .2s 1}
+  @keyframes dust{10%{opacity:.6}100%{opacity:0;transform:translateX(60px)}}
+</style>
+<defs>
+  <clipPath id="screen"><rect x="0" y="34" width="900" height="232"/></clipPath>
+  <radialGradient id="beam" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#f3e6cc"/></radialGradient>
+</defs>
+<!-- film strip -->
+<rect width="900" height="300" rx="16" fill="#15111a"/>
+<g class="holes">
+  <g fill="#2d2535">
+    <rect x="10" y="10" width="22" height="14" rx="3"/><rect x="50" y="10" width="22" height="14" rx="3"/><rect x="90" y="10" width="22" height="14" rx="3"/><rect x="130" y="10" width="22" height="14" rx="3"/><rect x="170" y="10" width="22" height="14" rx="3"/><rect x="210" y="10" width="22" height="14" rx="3"/><rect x="250" y="10" width="22" height="14" rx="3"/><rect x="290" y="10" width="22" height="14" rx="3"/><rect x="330" y="10" width="22" height="14" rx="3"/><rect x="370" y="10" width="22" height="14" rx="3"/><rect x="410" y="10" width="22" height="14" rx="3"/><rect x="450" y="10" width="22" height="14" rx="3"/><rect x="490" y="10" width="22" height="14" rx="3"/><rect x="530" y="10" width="22" height="14" rx="3"/><rect x="570" y="10" width="22" height="14" rx="3"/><rect x="610" y="10" width="22" height="14" rx="3"/><rect x="650" y="10" width="22" height="14" rx="3"/><rect x="690" y="10" width="22" height="14" rx="3"/><rect x="730" y="10" width="22" height="14" rx="3"/><rect x="770" y="10" width="22" height="14" rx="3"/><rect x="810" y="10" width="22" height="14" rx="3"/><rect x="850" y="10" width="22" height="14" rx="3"/><rect x="890" y="10" width="22" height="14" rx="3"/><rect x="930" y="10" width="22" height="14" rx="3"/>
+  </g>
+  <g fill="#2d2535" transform="translate(0,266)">
+    <rect x="10" y="10" width="22" height="14" rx="3"/><rect x="50" y="10" width="22" height="14" rx="3"/><rect x="90" y="10" width="22" height="14" rx="3"/><rect x="130" y="10" width="22" height="14" rx="3"/><rect x="170" y="10" width="22" height="14" rx="3"/><rect x="210" y="10" width="22" height="14" rx="3"/><rect x="250" y="10" width="22" height="14" rx="3"/><rect x="290" y="10" width="22" height="14" rx="3"/><rect x="330" y="10" width="22" height="14" rx="3"/><rect x="370" y="10" width="22" height="14" rx="3"/><rect x="410" y="10" width="22" height="14" rx="3"/><rect x="450" y="10" width="22" height="14" rx="3"/><rect x="490" y="10" width="22" height="14" rx="3"/><rect x="530" y="10" width="22" height="14" rx="3"/><rect x="570" y="10" width="22" height="14" rx="3"/><rect x="610" y="10" width="22" height="14" rx="3"/><rect x="650" y="10" width="22" height="14" rx="3"/><rect x="690" y="10" width="22" height="14" rx="3"/><rect x="730" y="10" width="22" height="14" rx="3"/><rect x="770" y="10" width="22" height="14" rx="3"/><rect x="810" y="10" width="22" height="14" rx="3"/><rect x="850" y="10" width="22" height="14" rx="3"/><rect x="890" y="10" width="22" height="14" rx="3"/><rect x="930" y="10" width="22" height="14" rx="3"/>
+  </g>
+</g>
+<g clip-path="url(#screen)">
+  <rect x="0" y="34" width="900" height="232" fill="url(#beam)"/>
+  <!-- ground -->
+  <path d="M0 238 Q450 232 900 238" stroke="#1b1b1b" stroke-width="3" fill="none"/>
+  <g fill="#c9b48e"><ellipse cx="120" cy="250" rx="6" ry="2"/><ellipse cx="380" cy="246" rx="9" ry="2.5"/><ellipse cx="700" cy="252" rx="7" ry="2"/></g>
+
+  <!-- title -->
+  <g class="title">
+    <text x="44" y="104" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="58" font-weight="900" fill="#141414" letter-spacing="1">IKRAM'S STUDIO</text>
+  </g>
+  <g class="sub">
+    <text x="46" y="136" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#5a5048">Browser extensions  ·  Stick-figure films  ·  Documentaries</text>
+  </g>
+  <!-- clapperboard -->
+  <g class="clap" transform="translate(46,178)">
+    <rect x="0" y="14" width="210" height="40" rx="5" fill="#141414"/>
+    <text x="105" y="40" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">SCENE 1  ·  TAKE 1  ·  ACTION</text>
+    <g class="clapTop">
+      <rect x="0" y="0" width="210" height="13" rx="3" fill="#141414"/>
+      <g fill="#fff"><path d="M16 0h16l-10 13h-16z"/><path d="M56 0h16l-10 13h-16z"/><path d="M96 0h16l-10 13h-16z"/><path d="M136 0h16l-10 13h-16z"/><path d="M176 0h16l-10 13h-16z"/></g>
+    </g>
+  </g>
+
+  <!-- dust puff behind walker -->
+  <g class="dust"><circle cx="630" cy="232" r="6" fill="#d8c7a5"/><circle cx="645" cy="228" r="4" fill="#d8c7a5"/></g>
+
+  <!-- stick figure -->
+  <g transform="translate(610,108)">
+    <g class="walker">
+      <g class="bob">
+        <g stroke="#141414" stroke-width="5" stroke-linecap="round" fill="none">
+          <line x1="0" y1="20" x2="0" y2="70"/>
+          <g class="legL"><line x1="0" y1="70" x2="-14" y2="128"/></g>
+          <g class="legR"><line x1="0" y1="70" x2="14" y2="128"/></g>
+          <line x1="0" y1="34" x2="-34" y2="58"/>
+          <g class="wave"><line x1="0" y1="32" x2="40" y2="2"/></g>
+          <circle cx="0" cy="0" r="20" fill="#fffdf5"/>
+        </g>
+        <g class="blink"><g class="eye"><circle cx="-6" cy="-3" r="2.6" fill="#141414"/><circle cx="7" cy="-3" r="2.6" fill="#141414"/></g></g>
+        <path d="M-7 7 Q0 13 8 7" stroke="#141414" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <!-- sign -->
+        <g class="sign">
+          <line x1="40" y1="2" x2="56" y2="-10" stroke="#7a5a32" stroke-width="5" stroke-linecap="round"/>
+          <rect x="44" y="-72" width="210" height="64" rx="8" fill="#ffd84d" stroke="#141414" stroke-width="4"/>
+          <text x="149" y="-42" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#141414">Hi! I'm Ikram</text>
+          <text x="149" y="-18" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#141414">I code &amp; I animate</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect class="flicker" x="0" y="34" width="900" height="232" fill="#000"/>
+</g>
+</svg>

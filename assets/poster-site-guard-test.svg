@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="315" viewBox="0 0 210 315" role="img" aria-label="SITE GUARD TEST: A harmless villain.">
+<style>
+.spot{animation:spot 5s ease-in-out 3.6s infinite}
+@keyframes spot{0%{transform:translateX(-260px)}45%,100%{transform:translateX(260px)}}
+.float{animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-6px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.b1,.b2,.b3{animation:bub 2.2s ease-in infinite;opacity:0}.b2{animation-delay:.7s}.b3{animation-delay:1.4s}@keyframes bub{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-46px)}}.liq{animation:liq 1.6s ease-in-out infinite alternate}@keyframes liq{to{transform:translateX(-6px)}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#e2621b"/><stop offset=".75" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="210" height="315" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="210" height="315" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="14" cy="12" r="2.4"/><circle cx="28" cy="12" r="2.4"/><circle cx="42" cy="12" r="2.4"/><circle cx="56" cy="12" r="2.4"/><circle cx="70" cy="12" r="2.4"/><circle cx="84" cy="12" r="2.4"/><circle cx="98" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="126" cy="12" r="2.4"/><circle cx="140" cy="12" r="2.4"/><circle cx="154" cy="12" r="2.4"/><circle cx="168" cy="12" r="2.4"/><circle cx="182" cy="12" r="2.4"/><circle cx="196" cy="12" r="2.4"/></g>
+<text x="105" y="34" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="3" fill="#ffffffcc">IKRAM PRESENTS</text>
+<g transform="translate(105,118)"><g class="float"><path d="M-14 -50 V-12 L-44 40 C-48 48 -42 56 -34 56 H34 C42 56 48 48 44 40 L14 -12 V-50 Z" fill="#ffffff22" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><clipPath id="fl"><path d="M-14 -50 V-12 L-44 40 C-48 48 -42 56 -34 56 H34 C42 56 48 48 44 40 L14 -12 V-50 Z"/></clipPath><g clip-path="url(#fl)"><path class="liq" d="M-60 14 q12 -8 24 0 t24 0 t24 0 t24 0 t24 0 V70 H-60Z" fill="#3ee0b0"/></g><line x1="-20" y1="-50" x2="20" y2="-50" stroke="#fff" stroke-width="5" stroke-linecap="round"/><g fill="#3ee0b0"><circle class="b1" cx="-8" cy="-14" r="4"/><circle class="b2" cx="4" cy="-20" r="3"/><circle class="b3" cx="-2" cy="-10" r="5"/></g><text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="12" fill="#0b3d30">evil.js</text></g></g>
+<text x="16" y="212" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="25" fill="#fff" letter-spacing=".5"><tspan x="16" dy="0">SITE GUARD</tspan><tspan x="16" dy="27">TEST</tspan></text>
+<text x="16" y="262" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-style="italic" fill="#e6e0ea">"A harmless villain."</text>
+<line x1="16" y1="276" x2="194" y2="276" stroke="#ffffff33"/>
+<text x="16" y="294" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" letter-spacing="1.5" fill="#ffffffaa">LIVE DEMO · GITHUB PAGES</text>
+<g class="spot"><rect x="-80" y="-20" width="90" height="360" fill="url(#sp)" transform="rotate(14 105 157)"/></g>
+</g>
+<rect x=".5" y=".5" width="209" height="314" rx="12" fill="none" stroke="#ffffff22"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="End credits. Directed by Ikram Arshad. Starring Site Guard, Click Guard, API Call Logger and Site Guard Test.">
+<style>
+  .roll{animation:roll 16s linear infinite}
+  @keyframes roll{from{transform:translateY(190px)}to{transform:translateY(-520px)}}
+  .h{font:700 11px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:3px;fill:#8b7f75}
+  .n{font:22px Impact,'Arial Black','Helvetica Neue',sans-serif;fill:#f2ead8;letter-spacing:1px}
+  .s{font:14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#cfc6b6}
+</style>
+<defs>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15111a"/><stop offset=".25" stop-color="#15111a" stop-opacity="0"/><stop offset=".75" stop-color="#15111a" stop-opacity="0"/><stop offset="1" stop-color="#15111a"/></linearGradient>
+  <clipPath id="c"><rect width="900" height="190" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="900" height="190" fill="#15111a"/>
+<g class="roll" text-anchor="middle">
+  <text x="450" y="0" class="h">DIRECTED BY</text><text x="450" y="28" class="n">IKRAM ARSHAD</text>
+  <text x="450" y="80" class="h">STARRING</text>
+  <text x="450" y="106" class="s">Site Guard  ·  Click Guard  ·  API Call Logger</text>
+  <text x="450" y="128" class="s">and Site Guard Test as the harmless villain</text>
+  <text x="450" y="180" class="h">WRITTEN IN</text><text x="450" y="204" class="s">JavaScript  ·  HTML  ·  CSS  ·  Chrome Manifest V3</text>
+  <text x="450" y="256" class="h">VISUAL EFFECTS</text><text x="450" y="280" class="s">Stick figures, three.js and a lot of SVG</text>
+  <text x="450" y="332" class="h">NO BUGS WERE HARMED</text><text x="450" y="356" class="s">(they were blocked)</text>
+  <text x="450" y="420" class="n">THE END?</text>
+  <text x="450" y="446" class="s">New episodes every week. Hit ★ to stay tuned.</text>
+</g>
+<rect width="900" height="190" fill="url(#fade)"/>
+</g>
+</svg>

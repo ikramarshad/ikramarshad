@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="315" viewBox="0 0 210 315" role="img" aria-label="CLICK GUARD: Not every button is what it seems.">
+<style>
+.spot{animation:spot 5s ease-in-out 1.2s infinite}
+@keyframes spot{0%{transform:translateX(-260px)}45%,100%{transform:translateX(260px)}}
+.float{animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-6px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.cur{animation:cur 3.6s ease-in-out infinite}@keyframes cur{0%{transform:translate(55px,55px)}35%,85%{transform:translate(6px,4px)}100%{transform:translate(55px,55px)}}.ok{animation:ok 3.6s steps(1) infinite}.warn{opacity:0;animation:warn 3.6s steps(1) infinite}@keyframes ok{0%{opacity:1}38%{opacity:0}88%{opacity:1}}@keyframes warn{0%{opacity:0}38%{opacity:1}88%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#3557d6"/><stop offset=".75" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="210" height="315" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="210" height="315" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="14" cy="12" r="2.4"/><circle cx="28" cy="12" r="2.4"/><circle cx="42" cy="12" r="2.4"/><circle cx="56" cy="12" r="2.4"/><circle cx="70" cy="12" r="2.4"/><circle cx="84" cy="12" r="2.4"/><circle cx="98" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="126" cy="12" r="2.4"/><circle cx="140" cy="12" r="2.4"/><circle cx="154" cy="12" r="2.4"/><circle cx="168" cy="12" r="2.4"/><circle cx="182" cy="12" r="2.4"/><circle cx="196" cy="12" r="2.4"/></g>
+<text x="105" y="34" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="3" fill="#ffffffcc">IKRAM PRESENTS</text>
+<g transform="translate(105,118)"><g class="float"><rect x="-62" y="-24" width="124" height="44" rx="10" fill="#2bb673"/><g class="ok"><text y="5" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="16" fill="#fff">DOWNLOAD</text></g><g class="warn"><rect x="-62" y="-24" width="124" height="44" rx="10" fill="#ffd84d" stroke="#141414" stroke-width="3"/><text y="5" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="15" fill="#141414">FAKE LINK!</text><text y="44" text-anchor="middle" font-family="Consolas,monospace" font-size="10" fill="#fff">→ free-prize.xyz</text></g><g class="cur"><path d="M0 0 L0 30 L8 22 L14 36 L20 33 L14 20 L25 20 Z" fill="#fff" stroke="#141414" stroke-width="2.5" stroke-linejoin="round"/></g></g></g>
+<text x="16" y="238" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="25" fill="#fff" letter-spacing=".5">CLICK GUARD</text>
+<text x="16" y="262" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-style="italic" fill="#e6e0ea">"Not every button is what it seems."</text>
+<line x1="16" y1="276" x2="194" y2="276" stroke="#ffffff33"/>
+<text x="16" y="294" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" letter-spacing="1.5" fill="#ffffffaa">CHROME EXTENSION · MV3</text>
+<g class="spot"><rect x="-80" y="-20" width="90" height="360" fill="url(#sp)" transform="rotate(14 105 157)"/></g>
+</g>
+<rect x=".5" y=".5" width="209" height="314" rx="12" fill="none" stroke="#ffffff22"/>
+</svg>
