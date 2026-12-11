@@ -18,6 +18,7 @@
   <a href="https://ikramarshad.github.io/site-guard-test/"><img src="assets/poster-site-guard-test.svg" width="18.5%" alt="Site Guard Test: a harmless test page to watch Site Guard work"></a>
   <a href="https://github.com/ikramarshad/Nearby_Nest"><img src="assets/poster-nearby-nest.svg" width="18.5%" alt="Nearby Nest: send files between Android and Windows over your own Wi-Fi"></a>
 </p>
+<p align="center"><a href="https://github.com/ikramarshad/Nearby_Nest/releases/latest"><img src="https://img.shields.io/github/v/release/ikramarshad/Nearby_Nest?label=Nearby%20Nest&color=2bb3a3&style=flat-square" alt="Latest Nearby Nest release"></a></p>
 
 <details>
 <summary><b>🎟️ What's each film about?</b></summary>
@@ -28,7 +29,7 @@
 <tr><td width="30%">🖱️ <b><a href="https://github.com/ikramarshad/click-guard">Click Guard</a></b></td><td>Spots links whose text lies about where they go, swapped links, invisible overlays, popunders and shady redirects.</td></tr>
 <tr><td width="30%">📡 <b><a href="https://github.com/ikramarshad/api-call-logger">API Call Logger</a></b></td><td>Records every fetch, XHR, GraphQL, WebSocket and SSE call per tab, with JSON, HAR and cURL export, and edit and resend.</td></tr>
 <tr><td width="30%">🧪 <b><a href="https://ikramarshad.github.io/site-guard-test/">Site Guard Test</a></b></td><td>A safe "evil" page you can open to watch Site Guard catch things live.</td></tr>
-<tr><td width="30%">🪺 <b><a href="https://github.com/ikramarshad/Nearby_Nest">Nearby Nest</a></b></td><td>Sends files, folders and text between Android and Windows (and phone to phone) over your own Wi-Fi. PIN pairing, encrypted transfers, every file checked to be an exact copy. <a href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download v1.0.0</a>.</td></tr>
+<tr><td width="30%">🪺 <b><a href="https://github.com/ikramarshad/Nearby_Nest">Nearby Nest</a></b></td><td>Sends files, folders and text between Android and Windows (and phone to phone) over your own Wi-Fi. PIN pairing, encrypted transfers, every file checked to be an exact copy. <a href="https://github.com/ikramarshad/Nearby_Nest/releases/latest"><img src="https://img.shields.io/github/v/release/ikramarshad/Nearby_Nest?label=download&color=2bb3a3&style=flat-square" alt="Latest Nearby Nest release" align="absmiddle"></a></td></tr>
 </table>
 
 </details>
