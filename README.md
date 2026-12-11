@@ -6,16 +6,17 @@
 
 <p align="center">
   <b>I make browser extensions that protect people, and stick-figure films that make them laugh.</b><br>
-  <sub>Currently shooting: security tools for Chrome · Coming soon: more animated shorts</sub>
+  <sub>Currently shooting: security tools for Chrome · Now playing: Nearby Nest for Android and Windows · Coming soon: more animated shorts</sub>
 </p>
 
 ## 🍿 Now showing
 
 <p align="center">
-  <a href="https://github.com/ikramarshad/site-guard"><img src="assets/poster-site-guard.svg" width="23%" alt="Site Guard: blocks crypto miners, keyloggers and password leaks"></a>
-  <a href="https://github.com/ikramarshad/click-guard"><img src="assets/poster-click-guard.svg" width="23%" alt="Click Guard: catches deceptive links and fake buttons"></a>
-  <a href="https://github.com/ikramarshad/api-call-logger"><img src="assets/poster-api-call-logger.svg" width="23%" alt="API Call Logger: records every fetch, XHR, GraphQL and WebSocket call"></a>
-  <a href="https://ikramarshad.github.io/site-guard-test/"><img src="assets/poster-site-guard-test.svg" width="23%" alt="Site Guard Test: a harmless test page to watch Site Guard work"></a>
+  <a href="https://github.com/ikramarshad/site-guard"><img src="assets/poster-site-guard.svg" width="18.5%" alt="Site Guard: blocks crypto miners, keyloggers and password leaks"></a>
+  <a href="https://github.com/ikramarshad/click-guard"><img src="assets/poster-click-guard.svg" width="18.5%" alt="Click Guard: catches deceptive links and fake buttons"></a>
+  <a href="https://github.com/ikramarshad/api-call-logger"><img src="assets/poster-api-call-logger.svg" width="18.5%" alt="API Call Logger: records every fetch, XHR, GraphQL and WebSocket call"></a>
+  <a href="https://ikramarshad.github.io/site-guard-test/"><img src="assets/poster-site-guard-test.svg" width="18.5%" alt="Site Guard Test: a harmless test page to watch Site Guard work"></a>
+  <a href="https://github.com/ikramarshad/Nearby_Nest"><img src="assets/poster-nearby-nest.svg" width="18.5%" alt="Nearby Nest: send files between Android and Windows over your own Wi-Fi"></a>
 </p>
 
 <details>
@@ -27,6 +28,7 @@
 <tr><td width="30%">🖱️ <b><a href="https://github.com/ikramarshad/click-guard">Click Guard</a></b></td><td>Spots links whose text lies about where they go, swapped links, invisible overlays, popunders and shady redirects.</td></tr>
 <tr><td width="30%">📡 <b><a href="https://github.com/ikramarshad/api-call-logger">API Call Logger</a></b></td><td>Records every fetch, XHR, GraphQL, WebSocket and SSE call per tab, with JSON, HAR and cURL export, and edit and resend.</td></tr>
 <tr><td width="30%">🧪 <b><a href="https://ikramarshad.github.io/site-guard-test/">Site Guard Test</a></b></td><td>A safe "evil" page you can open to watch Site Guard catch things live.</td></tr>
+<tr><td width="30%">🪺 <b><a href="https://github.com/ikramarshad/Nearby_Nest">Nearby Nest</a></b></td><td>Sends files, folders and text between Android and Windows (and phone to phone) over your own Wi-Fi. PIN pairing, encrypted transfers, every file checked to be an exact copy. <a href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download v1.0.0</a>.</td></tr>
 </table>
 
 </details>
@@ -43,6 +45,7 @@
 <h3>🎬 The studio</h3>
 <ul>
 <li>🧩 Chrome extensions (Manifest V3), JavaScript, DevTools panels</li>
+<li>📱 Android apps in Kotlin and Jetpack Compose, Windows apps in C# and WPF</li>
 <li>🎥 Stick-figure shorts, reels and history documentaries, built with code</li>
 <li>🛠️ three.js · HyperFrames · Playwright · Google Vids</li>
 </ul>
