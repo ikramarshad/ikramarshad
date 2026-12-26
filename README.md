@@ -26,7 +26,6 @@
   <a href="https://github.com/ikramarshad/video_editor/releases/latest"><img src="https://img.shields.io/github/v/release/ikramarshad/video_editor?label=Video%20Editor&color=c2185b&style=flat-square" alt="Latest Video Editor release"></a>
   <a href="https://github.com/ikramarshad/Nearby_Nest/releases/latest"><img src="https://img.shields.io/github/v/release/ikramarshad/Nearby_Nest?label=Nearby%20Nest&color=2bb3a3&style=flat-square" alt="Latest Nearby Nest release"></a>
   <a href="https://github.com/ikramarshad/starden-linux"><img src="https://img.shields.io/badge/Starden%20for%20Linux-1.0.1-b7791f?style=flat-square" alt="Starden for Linux 1.0.1"></a>
-  <a href="https://github.com/ikramarshad/linux_doctor/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/ikramarshad/linux_doctor/tests.yml?label=Linux%20Doctor%20tests&style=flat-square" alt="Linux Doctor tests"></a>
 </p>
 
 ## 🤖 AI agent skills
