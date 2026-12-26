@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="End credits. Directed by Ikram Arshad. Starring Site Guard, Click Guard, API Call Logger and Site Guard Test.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="End credits. Directed by Ikram Arshad. Starring Starden, Video Editor, Linux Doctor, Nearby Nest, CodeShield and Code Tree Explorer.">
 <style>
-  .roll{animation:roll 16s linear infinite}
-  @keyframes roll{from{transform:translateY(190px)}to{transform:translateY(-520px)}}
+  .roll{animation:roll 17s linear infinite}
+  @keyframes roll{from{transform:translateY(190px)}to{transform:translateY(-540px)}}
   .h{font:700 11px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:3px;fill:#8b7f75}
   .n{font:22px Impact,'Arial Black','Helvetica Neue',sans-serif;fill:#f2ead8;letter-spacing:1px}
   .s{font:14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#cfc6b6}
@@ -15,13 +15,14 @@
 <g class="roll" text-anchor="middle">
   <text x="450" y="0" class="h">DIRECTED BY</text><text x="450" y="28" class="n">IKRAM ARSHAD</text>
   <text x="450" y="80" class="h">STARRING</text>
-  <text x="450" y="106" class="s">Site Guard  ·  Click Guard  ·  API Call Logger</text>
-  <text x="450" y="128" class="s">and Site Guard Test as the harmless villain</text>
-  <text x="450" y="180" class="h">WRITTEN IN</text><text x="450" y="204" class="s">JavaScript  ·  HTML  ·  CSS  ·  Chrome Manifest V3</text>
-  <text x="450" y="256" class="h">VISUAL EFFECTS</text><text x="450" y="280" class="s">Stick figures, three.js and a lot of SVG</text>
-  <text x="450" y="332" class="h">NO BUGS WERE HARMED</text><text x="450" y="356" class="s">(they were blocked)</text>
-  <text x="450" y="420" class="n">THE END?</text>
-  <text x="450" y="446" class="s">New episodes every week. Hit ★ to stay tuned.</text>
+  <text x="450" y="106" class="s">Starden  ·  Video Editor  ·  Linux Doctor  ·  Nearby Nest</text>
+  <text x="450" y="128" class="s">CodeShield  ·  Code Tree Explorer</text>
+  <text x="450" y="150" class="s">with Site Guard, Click Guard and API Call Logger</text>
+  <text x="450" y="200" class="h">WRITTEN IN</text><text x="450" y="224" class="s">C#  ·  Java  ·  Kotlin  ·  Python  ·  JavaScript</text>
+  <text x="450" y="276" class="h">VISUAL EFFECTS</text><text x="450" y="300" class="s">Stick figures, three.js and a lot of SVG</text>
+  <text x="450" y="352" class="h">NO BUGS WERE HARMED</text><text x="450" y="376" class="s">(they were blocked)</text>
+  <text x="450" y="440" class="n">THE END?</text>
+  <text x="450" y="466" class="s">New releases all the time. Hit ★ to stay tuned, or sponsor the next one.</text>
 </g>
 <rect width="900" height="190" fill="url(#fade)"/>
 </g>

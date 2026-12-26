@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="240" viewBox="0 0 430 240" role="img" aria-label="Linux Doctor: Paste an error, get the fix step by step. Fully offline, knows 27 distros, warns before danger.">
+<style>
+.spot{animation:spot 6s ease-in-out 3s infinite}
+@keyframes spot{0%{transform:translateX(-300px)}40%,100%{transform:translateX(560px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.mono{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+.ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.l1,.l2,.l3{opacity:0;animation:line 6s steps(1) infinite}.l2{animation-delay:1s}.l3{animation-delay:2s}@keyframes line{0%{opacity:0}5%,85%{opacity:1}100%{opacity:0}}.beat{stroke-dasharray:240;stroke-dashoffset:240;animation:beat 2s linear infinite}@keyframes beat{to{stroke-dashoffset:-240}}.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7490"/><stop offset=".7" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="430" height="240" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="430" height="240" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="16" cy="12" r="2.4"/><circle cx="32" cy="12" r="2.4"/><circle cx="48" cy="12" r="2.4"/><circle cx="64" cy="12" r="2.4"/><circle cx="80" cy="12" r="2.4"/><circle cx="96" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="128" cy="12" r="2.4"/><circle cx="144" cy="12" r="2.4"/><circle cx="160" cy="12" r="2.4"/><circle cx="176" cy="12" r="2.4"/><circle cx="192" cy="12" r="2.4"/><circle cx="208" cy="12" r="2.4"/><circle cx="224" cy="12" r="2.4"/><circle cx="240" cy="12" r="2.4"/><circle cx="256" cy="12" r="2.4"/><circle cx="272" cy="12" r="2.4"/><circle cx="288" cy="12" r="2.4"/><circle cx="304" cy="12" r="2.4"/><circle cx="320" cy="12" r="2.4"/><circle cx="336" cy="12" r="2.4"/><circle cx="352" cy="12" r="2.4"/><circle cx="368" cy="12" r="2.4"/><circle cx="384" cy="12" r="2.4"/><circle cx="400" cy="12" r="2.4"/><circle cx="416" cy="12" r="2.4"/></g>
+<g transform="translate(100,128)"><rect x="-84" y="-66" width="168" height="118" rx="8" fill="#06141a" stroke="#5ad1e6" stroke-width="3"/><rect x="-84" y="-66" width="168" height="16" rx="8" fill="#0c2830"/><g transform="translate(-72,-58)"><circle r="3" fill="#ff5f57"/><circle cx="10" r="3" fill="#febc2e"/><circle cx="20" r="3" fill="#28c840"/></g><g class="mono" font-size="9.5"><text x="-76" y="-34" fill="#7ee787">$ ldoc "Unable to locate</text><text x="-76" y="-22" fill="#7ee787">   package nginx"</text><g class="l1"><text x="-76" y="-6" fill="#79c0ff">Why: package list is old</text></g><g class="l2"><text x="-76" y="8" fill="#e6edf3">Fix: sudo apt update</text></g><g class="l3"><text x="-76" y="22" fill="#e6edf3">     sudo apt install nginx</text><rect class="cur" x="-76" y="28" width="6" height="10" fill="#e6edf3"/></g></g><path class="beat" d="M-84 72 h50 l8 -16 l10 30 l8 -22 l6 8 h86" fill="none" stroke="#5ad1e6" stroke-width="3" stroke-linejoin="round"/></g>
+<text x="205" y="50" class="ui" font-size="9.5" letter-spacing="2" fill="#ffffffcc">IKRAM PRESENTS · FEATURE</text>
+<text x="205" y="86" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="32" fill="#fff" letter-spacing=".5"><tspan x="205" dy="0">LINUX</tspan><tspan x="205" dy="32">DOCTOR</tspan></text>
+<text x="205" y="140" class="ui" font-size="12" fill="#ece6f0">Paste an error, get the fix step</text><text x="205" y="155" class="ui" font-size="12" fill="#ece6f0">by step. Fully offline, knows</text><text x="205" y="170" class="ui" font-size="12" fill="#ece6f0">27 distros, warns before danger.</text>
+<g transform="translate(205,180)"><rect x="0" y="0" width="46.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="23.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Linux</text><rect x="52.0" y="0" width="82.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="93.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Python 2.6+</text><rect x="140.0" y="0" width="34.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="157.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">MIT</text></g>
+<line x1="205" y1="204" x2="412" y2="204" stroke="#ffffff2a"/>
+<text x="205" y="222" class="ui" font-size="9.5" letter-spacing="1.6" fill="#ffffffaa">OPEN SOURCE · TERMINAL</text>
+<g class="spot"><rect x="-120" y="-30" width="110" height="320" fill="url(#sp)" transform="rotate(16 215 120)"/></g>
+</g>
+<rect x=".5" y=".5" width="429" height="239" rx="14" fill="none" stroke="#ffffff26"/>
+</svg>

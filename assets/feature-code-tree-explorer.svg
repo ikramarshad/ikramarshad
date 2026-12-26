@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="240" viewBox="0 0 430 240" role="img" aria-label="Code Tree Explorer: Maps any codebase as an interactive tree: entry point first, every function explained.">
+<style>
+.spot{animation:spot 6s ease-in-out 2.2s infinite}
+@keyframes spot{0%{transform:translateX(-300px)}40%,100%{transform:translateX(560px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.mono{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+.ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.br{stroke-dasharray:80;stroke-dashoffset:80;animation:grow 4s ease-out infinite}.b2{animation-delay:.4s}.b3{animation-delay:.8s}.b4{animation-delay:1.2s}.b5{animation-delay:1.6s}@keyframes grow{0%{stroke-dashoffset:80}30%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:80}}.nd{opacity:0;animation:nd 4s ease-out infinite}@keyframes nd{0%,20%{opacity:0}35%,85%{opacity:1}100%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".7" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="430" height="240" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="430" height="240" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="16" cy="12" r="2.4"/><circle cx="32" cy="12" r="2.4"/><circle cx="48" cy="12" r="2.4"/><circle cx="64" cy="12" r="2.4"/><circle cx="80" cy="12" r="2.4"/><circle cx="96" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="128" cy="12" r="2.4"/><circle cx="144" cy="12" r="2.4"/><circle cx="160" cy="12" r="2.4"/><circle cx="176" cy="12" r="2.4"/><circle cx="192" cy="12" r="2.4"/><circle cx="208" cy="12" r="2.4"/><circle cx="224" cy="12" r="2.4"/><circle cx="240" cy="12" r="2.4"/><circle cx="256" cy="12" r="2.4"/><circle cx="272" cy="12" r="2.4"/><circle cx="288" cy="12" r="2.4"/><circle cx="304" cy="12" r="2.4"/><circle cx="320" cy="12" r="2.4"/><circle cx="336" cy="12" r="2.4"/><circle cx="352" cy="12" r="2.4"/><circle cx="368" cy="12" r="2.4"/><circle cx="384" cy="12" r="2.4"/><circle cx="400" cy="12" r="2.4"/><circle cx="416" cy="12" r="2.4"/></g>
+<g transform="translate(100,128)"><g transform="translate(-14,0) scale(.86)"><rect x="-86" y="-12" width="44" height="24" rx="5" fill="#ffd84d"/><text x="-64" y="4" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#141414">main()</text><g fill="none" stroke="#c4b5fd" stroke-width="2.5"><path class="br" d="M-42 0 C-20 0 -20 -44 2 -44"/><path class="br b2" d="M-42 0 H2"/><path class="br b3" d="M-42 0 C-20 0 -20 44 2 44"/><path class="br b4" d="M46 -44 C60 -44 60 -62 74 -62"/><path class="br b5" d="M46 -44 C60 -44 60 -26 74 -26"/></g><g class="nd" style="animation-delay:0.2s"><rect x="2" y="-54" width="44" height="20" rx="5" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/><text x="24" y="-40" text-anchor="middle" class="mono" font-size="8.5" fill="#ede9fe">load()</text></g><g class="nd" style="animation-delay:0.6s"><rect x="2" y="-10" width="44" height="20" rx="5" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/><text x="24" y="4" text-anchor="middle" class="mono" font-size="8.5" fill="#ede9fe">scan()</text></g><g class="nd" style="animation-delay:1.0s"><rect x="2" y="34" width="44" height="20" rx="5" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/><text x="24" y="48" text-anchor="middle" class="mono" font-size="8.5" fill="#ede9fe">render()</text></g><g class="nd" style="animation-delay:1.4s"><rect x="74" y="-72" width="44" height="20" rx="5" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/><text x="96" y="-58" text-anchor="middle" class="mono" font-size="8.5" fill="#ede9fe">read()</text></g><g class="nd" style="animation-delay:1.8s"><rect x="74" y="-36" width="44" height="20" rx="5" fill="#2e1065" stroke="#c4b5fd" stroke-width="2"/><text x="96" y="-22" text-anchor="middle" class="mono" font-size="8.5" fill="#ede9fe">parse()</text></g></g></g>
+<text x="205" y="50" class="ui" font-size="9.5" letter-spacing="2" fill="#ffffffcc">IKRAM PRESENTS · AGENT SKILL</text>
+<text x="205" y="86" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="32" fill="#fff" letter-spacing=".5"><tspan x="205" dy="0">CODE TREE</tspan><tspan x="205" dy="32">EXPLORER</tspan></text>
+<text x="205" y="140" class="ui" font-size="12" fill="#ece6f0">Maps any codebase as an</text><text x="205" y="155" class="ui" font-size="12" fill="#ece6f0">interactive tree: entry point</text><text x="205" y="170" class="ui" font-size="12" fill="#ece6f0">first, every function explained.</text>
+<g transform="translate(205,180)"><rect x="0" y="0" width="88.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="44.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Claude skill</text><rect x="94.0" y="0" width="70.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="129.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Live demo</text></g>
+<line x1="205" y1="204" x2="412" y2="204" stroke="#ffffff2a"/>
+<text x="205" y="222" class="ui" font-size="9.5" letter-spacing="1.6" fill="#ffffffaa">AGENT SKILL · MIT</text>
+<g class="spot"><rect x="-120" y="-30" width="110" height="320" fill="url(#sp)" transform="rotate(16 215 120)"/></g>
+</g>
+<rect x=".5" y=".5" width="429" height="239" rx="14" fill="none" stroke="#ffffff26"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="240" viewBox="0 0 430 240" role="img" aria-label="Starden: Photos, videos and files in one encrypted vault file. Fully offline. No account, no tracking.">
+<style>
+.spot{animation:spot 6s ease-in-out 0s infinite}
+@keyframes spot{0%{transform:translateX(-300px)}40%,100%{transform:translateX(560px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.mono{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+.ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.handle{animation:turn 4s ease-in-out infinite;transform-origin:0 0}@keyframes turn{0%,20%{transform:rotate(0)}45%,70%{transform:rotate(180deg)}95%,100%{transform:rotate(360deg)}}.it{animation:s1 4s ease-in infinite;opacity:0}.i2{animation-name:s2;animation-delay:1.3s}.i3{animation-name:s3;animation-delay:2.6s}@keyframes s1{0%{opacity:0;transform:translate(-80px,-78px)}10%,70%{opacity:1}100%{opacity:0;transform:translate(-8px,-8px) scale(.2)}}@keyframes s2{0%{opacity:0;transform:translate(-86px,64px)}10%,70%{opacity:1}100%{opacity:0;transform:translate(-8px,6px) scale(.2)}}@keyframes s3{0%{opacity:0;transform:translate(76px,-80px)}10%,70%{opacity:1}100%{opacity:0;transform:translate(8px,-8px) scale(.2)}}.lockp{animation:lk 4s ease-in-out infinite}@keyframes lk{0%,40%{opacity:.3}50%,100%{opacity:1}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b7791f"/><stop offset=".7" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="430" height="240" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="430" height="240" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="16" cy="12" r="2.4"/><circle cx="32" cy="12" r="2.4"/><circle cx="48" cy="12" r="2.4"/><circle cx="64" cy="12" r="2.4"/><circle cx="80" cy="12" r="2.4"/><circle cx="96" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="128" cy="12" r="2.4"/><circle cx="144" cy="12" r="2.4"/><circle cx="160" cy="12" r="2.4"/><circle cx="176" cy="12" r="2.4"/><circle cx="192" cy="12" r="2.4"/><circle cx="208" cy="12" r="2.4"/><circle cx="224" cy="12" r="2.4"/><circle cx="240" cy="12" r="2.4"/><circle cx="256" cy="12" r="2.4"/><circle cx="272" cy="12" r="2.4"/><circle cx="288" cy="12" r="2.4"/><circle cx="304" cy="12" r="2.4"/><circle cx="320" cy="12" r="2.4"/><circle cx="336" cy="12" r="2.4"/><circle cx="352" cy="12" r="2.4"/><circle cx="368" cy="12" r="2.4"/><circle cx="384" cy="12" r="2.4"/><circle cx="400" cy="12" r="2.4"/><circle cx="416" cy="12" r="2.4"/></g>
+<g transform="translate(100,128)"><circle r="58" fill="#2a2116" stroke="#f3c766" stroke-width="5"/><circle r="46" fill="none" stroke="#f3c76655" stroke-width="2" stroke-dasharray="4 6"/><g class="handle"><circle r="13" fill="#f3c766"/><g stroke="#f3c766" stroke-width="6" stroke-linecap="round"><line x1="0" y1="-12" x2="0" y2="-36"/><line x1="0" y1="12" x2="0" y2="36"/><line x1="-12" y1="0" x2="-36" y2="0"/><line x1="12" y1="0" x2="36" y2="0"/></g></g><circle r="5" fill="#2a2116"/><g class="lockp" transform="translate(40,40)"><rect x="-11" y="-4" width="22" height="17" rx="3" fill="#f3c766"/><path d="M-6 -4 v-5 a6 6 0 0 1 12 0 v5" fill="none" stroke="#f3c766" stroke-width="3.5"/></g><g class="it"><rect x="-12" y="-9" width="24" height="18" rx="3" fill="#fff"/><path d="M-9 6 l6 -7 l5 5 l3 -3 l4 5z" fill="#4caf50"/><circle cx="5" cy="-3" r="2.5" fill="#f9a825"/></g><g class="it i2"><rect x="-12" y="-9" width="24" height="18" rx="3" fill="#fff"/><path d="M-3 -5 l8 5 l-8 5z" fill="#e53935"/></g><g class="it i3"><path d="M-9 -12 h12 l6 6 v18 h-18z" fill="#fff"/><g stroke="#90a4ae" stroke-width="2"><line x1="-5" y1="0" x2="5" y2="0"/><line x1="-5" y1="5" x2="5" y2="5"/></g></g></g>
+<text x="205" y="50" class="ui" font-size="9.5" letter-spacing="2" fill="#ffffffcc">IKRAM PRESENTS · FEATURE</text>
+<text x="205" y="92" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="32" fill="#fff" letter-spacing=".5">STARDEN</text>
+<text x="205" y="116" class="ui" font-size="12" fill="#ece6f0">Photos, videos and files in one</text><text x="205" y="131" class="ui" font-size="12" fill="#ece6f0">encrypted vault file. Fully</text><text x="205" y="146" class="ui" font-size="12" fill="#ece6f0">offline. No account, no tracking.</text>
+<g transform="translate(205,156)"><rect x="0" y="0" width="46.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="23.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Linux</text><rect x="52.0" y="0" width="58.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="81.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Windows</text><rect x="116.0" y="0" width="58.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="145.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Android</text></g>
+<line x1="205" y1="204" x2="412" y2="204" stroke="#ffffff2a"/>
+<text x="205" y="222" class="ui" font-size="9.5" letter-spacing="1.6" fill="#ffffffaa">FREE · RPM · DEB · PORTABLE</text>
+<g class="spot"><rect x="-120" y="-30" width="110" height="320" fill="url(#sp)" transform="rotate(16 215 120)"/></g>
+</g>
+<rect x=".5" y=".5" width="429" height="239" rx="14" fill="none" stroke="#ffffff26"/>
+</svg>

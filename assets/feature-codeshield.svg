@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="240" viewBox="0 0 430 240" role="img" aria-label="Codeshield: Opt-in anti-bot protection for apps you own, with an owner key so you never lock yourself out.">
+<style>
+.spot{animation:spot 6s ease-in-out 0.7s infinite}
+@keyframes spot{0%{transform:translateX(-300px)}40%,100%{transform:translateX(560px)}}
+.bulbs circle{animation:bulb 1.2s steps(1) infinite}
+.bulbs circle:nth-child(2n){animation-delay:.6s}
+@keyframes bulb{0%{opacity:1}50%{opacity:.25}}
+.mono{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+.ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.bot{animation:bot 3.2s ease-in infinite}@keyframes bot{0%{transform:translate(-110px,30px);opacity:0}15%{opacity:1}45%{transform:translate(-40px,30px)}55%{transform:translate(-40px,30px)}100%{transform:translate(-40px,120px);opacity:0}}.key{animation:key 3.2s ease-in-out infinite}@keyframes key{0%,100%{transform:translate(70px,-40px) rotate(-20deg)}50%{transform:translate(64px,-46px) rotate(10deg)}}.trap{animation:trap 3.2s steps(1) infinite;opacity:0}@keyframes trap{0%,45%{opacity:0}50%,90%{opacity:1}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338ca"/><stop offset=".7" stop-color="#121016"/></linearGradient>
+<linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="430" height="240" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="430" height="240" fill="url(#bg)"/>
+<g class="bulbs" fill="#ffe08a"><circle cx="16" cy="12" r="2.4"/><circle cx="32" cy="12" r="2.4"/><circle cx="48" cy="12" r="2.4"/><circle cx="64" cy="12" r="2.4"/><circle cx="80" cy="12" r="2.4"/><circle cx="96" cy="12" r="2.4"/><circle cx="112" cy="12" r="2.4"/><circle cx="128" cy="12" r="2.4"/><circle cx="144" cy="12" r="2.4"/><circle cx="160" cy="12" r="2.4"/><circle cx="176" cy="12" r="2.4"/><circle cx="192" cy="12" r="2.4"/><circle cx="208" cy="12" r="2.4"/><circle cx="224" cy="12" r="2.4"/><circle cx="240" cy="12" r="2.4"/><circle cx="256" cy="12" r="2.4"/><circle cx="272" cy="12" r="2.4"/><circle cx="288" cy="12" r="2.4"/><circle cx="304" cy="12" r="2.4"/><circle cx="320" cy="12" r="2.4"/><circle cx="336" cy="12" r="2.4"/><circle cx="352" cy="12" r="2.4"/><circle cx="368" cy="12" r="2.4"/><circle cx="384" cy="12" r="2.4"/><circle cx="400" cy="12" r="2.4"/><circle cx="416" cy="12" r="2.4"/></g>
+<g transform="translate(100,128)"><path d="M0 -62 L48 -45 V0 C48 32 24 52 0 62 C-24 52 -48 32 -48 0 V-45 Z" fill="#1c1a3a" stroke="#a5b4fc" stroke-width="4"/><g fill="none" stroke="#a5b4fc" stroke-width="3" stroke-linecap="round"><path d="M-14 -14 l-12 12 l12 12"/><path d="M14 -14 l12 12 l-12 12"/><path d="M5 -20 l-10 40"/></g><g class="bot"><rect x="-10" y="-9" width="20" height="16" rx="4" fill="#cbd5e1"/><circle cx="-4" cy="-2" r="2.4" fill="#ef4444"/><circle cx="4" cy="-2" r="2.4" fill="#ef4444"/><line x1="0" y1="-9" x2="0" y2="-15" stroke="#cbd5e1" stroke-width="2"/></g><g class="trap"><text x="-40" y="56" text-anchor="middle" class="mono" font-size="10" fill="#fca5a5">bot trapped</text></g><g class="key"><circle r="8" fill="none" stroke="#ffd84d" stroke-width="4"/><path d="M8 0 h20 M22 0 v7 M28 0 v5" stroke="#ffd84d" stroke-width="4" stroke-linecap="round"/></g></g>
+<text x="205" y="50" class="ui" font-size="9.5" letter-spacing="2" fill="#ffffffcc">IKRAM PRESENTS · AGENT SKILL</text>
+<text x="205" y="92" font-family="Impact,'Arial Black','Helvetica Neue',sans-serif" font-size="32" fill="#fff" letter-spacing=".5">CODESHIELD</text>
+<text x="205" y="116" class="ui" font-size="12" fill="#ece6f0">Opt-in anti-bot protection for</text><text x="205" y="131" class="ui" font-size="12" fill="#ece6f0">apps you own, with an owner key</text><text x="205" y="146" class="ui" font-size="12" fill="#ece6f0">so you never lock yourself out.</text>
+<g transform="translate(205,156)"><rect x="0" y="0" width="88.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="44.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Claude skill</text><rect x="94.0" y="0" width="70.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="129.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Honeypots</text><rect x="170.0" y="0" width="52.0" height="20" rx="10" fill="#ffffff1f" stroke="#ffffff40"/><text x="196.0" y="14" text-anchor="middle" class="ui" font-size="10.5" fill="#fff">Tarpit</text></g>
+<line x1="205" y1="204" x2="412" y2="204" stroke="#ffffff2a"/>
+<text x="205" y="222" class="ui" font-size="9.5" letter-spacing="1.6" fill="#ffffffaa">AGENT SKILL · OPEN SOURCE</text>
+<g class="spot"><rect x="-120" y="-30" width="110" height="320" fill="url(#sp)" transform="rotate(16 215 120)"/></g>
+</g>
+<rect x=".5" y=".5" width="429" height="239" rx="14" fill="none" stroke="#ffffff26"/>
+</svg>
